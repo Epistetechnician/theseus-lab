@@ -1,5 +1,5 @@
 # State slices: theseus-lab-sandbox-v1 and theseus-replacement-loss-v14-paired-activation-ablation-v1.
-certifi==2026.7.22
+certifi==2026.10.18
 charset-normalizer==3.5.1
 filelock==4.0.4
 fsspec==2026.9.0
